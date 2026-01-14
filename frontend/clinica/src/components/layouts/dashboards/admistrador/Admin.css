@@ -1,0 +1,45 @@
+.container{
+    width: 100%;
+}
+
+.container h1{
+    padding: 2rem;
+}
+
+.cads-container{
+    width: 80vw;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin: 1rem auto;
+}
+
+.container .item{
+    flex: 0 0 48%;
+    width: 300px;
+    height: 300px;
+    border-radius: 8px;
+}
+
+.item h2, .item p{
+    text-align: center;
+}
+
+.item p {
+    margin-top: 2rem;
+    font-size: 2rem;
+}
+
+.item .pacientes, .item .consultas{
+    color: #007bff;
+}
+
+.item .agendas{
+    color: #1bf807;
+}
+
+.filtro{
+    margin-left: 1rem;
+}

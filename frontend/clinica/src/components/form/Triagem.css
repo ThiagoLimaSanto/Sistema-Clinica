@@ -1,0 +1,79 @@
+.sinais-vitais{
+    margin-left: 2rem;
+}
+
+.triagem-container {
+    padding: 1rem;
+}
+
+.triagem-control input {
+    width: 200px;
+    height: 30px;
+    margin-top: .3rem;
+}
+
+.triagem-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.triagem-form form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    width: 100%;
+    border-top: 1px solid #ccc;
+    border-bottom: 1px solid #ccc;
+    padding-top: 1rem;
+    margin-top: .3rem;
+}
+
+.triagem-control-full {
+    width: 400px;
+}
+
+.triagem-control-full .lista-alergias {
+    margin-bottom: 2rem;
+    max-height: 150px;
+    overflow-y: auto;
+    border: 1px solid #ccc;
+    max-width: 200px;
+    margin-top: .5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.item-alergia {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.5rem;
+    background-color: #f5f5f5;
+    border-radius: 4px;
+}
+
+.info-alergia {
+    flex: 1;
+}
+
+.triagem-control .btn-alergias {
+    margin-left: .5rem;
+    padding: .3rem;
+}
+
+.triagem-form .btn-triagem {
+    margin-left: 1rem;
+    display: flex;
+    gap: 1rem;
+}
+
+.lista-alergias .btn-remover{
+    color: #000;
+    border: none;
+    padding: .2rem .5rem;
+    border-radius: 4px;
+    cursor: pointer;
+}

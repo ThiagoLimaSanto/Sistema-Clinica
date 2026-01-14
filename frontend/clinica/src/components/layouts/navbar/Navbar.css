@@ -1,0 +1,87 @@
+.navbar-container{
+    background-color: #bcbec0;
+    display: flex;
+    justify-content: space-between;
+}
+.clinica h1{
+    margin: 0;
+    font-size: 1.8rem;
+    font-family: helvetica;
+    color: #4b4b4b;
+}
+
+.clinica span{
+    color: #e4e4e4;
+}
+
+.clinica{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.navbar{
+    display: flex;
+    margin-left: 1rem;
+}
+
+.navbar-logo img{
+    width: 100px;
+    height: 100px;
+    margin-right: .5rem;
+}
+
+.search input[type='text']{
+    background-color: #e4e4e4;
+    margin-left: .5rem;
+    padding-left: 1rem;
+    outline: none;
+    width: 600px;
+    height: 50px;
+    color: #555555;
+    border-radius: 8px;
+    border: none;
+}
+.perfil-container{
+    display: flex;
+    align-items: center;
+}
+
+.perfil{
+    background-color: #e4e4e4;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 1rem;
+    margin-right: 1rem;
+    outline: none;
+    width: 200px;
+    height: 50px;
+    border-radius: 8px;
+}
+
+.nome{
+    display: flex;
+    gap: .3rem;
+}
+
+.logout{
+    margin-right: .3rem;
+}
+
+.logout button{
+   border: none;
+}
+
+.logout button:hover{
+   background-color: #e4e4e4;
+}
+
+.logout button:hover > .icon-logout{
+    color: red;
+}
+
+.logout .icon-logout{
+    width: 20px;
+    height: 20px;
+}

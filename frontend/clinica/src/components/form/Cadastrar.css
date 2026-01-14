@@ -1,0 +1,88 @@
+form {
+    padding: 2rem;
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center
+}
+
+.form-container input[type='submit'],
+.button button {
+    border-radius: 8px;
+    border: none;
+    max-width: 100px;
+    min-height: 2.5rem;
+    width: 100%;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-top: 1rem;
+    transition: .4s;
+}
+
+.form-container input[type='submit'] {
+    background-color: #5fadd6;
+    color: #fff;
+}
+
+.button button{
+    color: #fff;
+    background-color: #b9b9b9;
+}
+
+.button button:hover {
+    background-color: rgb(114, 114, 114);
+}
+
+
+.button {
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    gap: 10px;
+}
+
+.form-container input[type='submit']:hover {
+    background-color: #4c8aac;
+}
+
+.control {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1rem;
+    width: 600px;
+    margin-top: .5rem;
+}
+
+.control input {
+    padding: .9rem;
+    border: 1px solid #777;
+    border-radius: 5px;
+    background-color: #fff;
+}
+
+.control input[type='date']{
+    width: 200px;;
+}
+
+.control input:focus {
+    outline: 1px solid #000;
+}
+
+.control input::placeholder {
+    font-size: 1.1rem;
+    color: #7b7b7b;
+}
+
+.control select{
+    padding: .2rem;
+    margin-top: .3rem;
+    width: 15%;
+}
+
+.consulta select{
+    width: 200px;
+}

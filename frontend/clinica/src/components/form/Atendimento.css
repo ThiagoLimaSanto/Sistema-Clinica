@@ -1,0 +1,141 @@
+.form-prontuario-container form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.form-prontuario-container .control {
+    display: flex;
+    flex-direction: column;
+}
+
+.control textarea {
+    margin-top: .5rem;
+}
+
+.control {
+    flex: 0 0 calc(50% - 20px);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+.form-prontuario-container form input[type='submit'] {
+    height: 20px;
+}
+
+.enviar {
+    margin-left: 2rem;
+    display: flex;
+    gap: 10px;
+}
+
+.enviar .cancelar {
+    background-color: #b9b9b9;
+    color: #FFF;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: .2s;
+    text-decoration: none;
+}
+
+.enviar .cancelar:hover {
+    background-color: #727272;
+}
+
+.hipotese .control-diagnostico {
+    display: flex;
+    gap: 10px;
+}
+
+.control-diagnostico {
+    margin-bottom: 1rem;
+}
+
+.tags-container, .lista-medicamentos {
+    margin-bottom: 2rem;
+    max-height: 150px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.tags-container button{
+    width: 1.5rem;
+    margin-left: .3rem;
+}
+
+.tags-container span, .lista-medicamentos span{
+    margin-bottom: .3rem;
+    border: 1px solid #ccc;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 90%;
+}
+
+.hipotese p {
+    margin-bottom: .5rem;
+}
+
+.control-diagnostico .input-diagnostico {
+    height: 20px;
+}
+
+.checkbox-card{
+    display: flex;
+    gap: 5px;
+}
+
+.control-diagnostico select{
+    margin-left: .5rem;
+}
+
+.prescricao-container .medicamento-inputs{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.medicamento-inputs input{
+    height: 30px;
+}
+
+.medicamento-inputs button{
+    max-width: 50px;
+    margin-bottom: .7rem;
+}
+
+.prescricao-container p{
+    margin-bottom: .5rem;
+}
+
+.info-med{
+    border: 1px solid #ccc;
+}
+
+.info-med span{
+    font-size: 15px;
+}
+
+.item-medicamento button{
+    margin-top: .5rem;
+    margin-bottom: 1rem;
+}
+
+.control-atestado{
+    display: flex;
+    flex-direction: column;
+}
+
+.control-atestado label{
+    margin-bottom: .5rem;
+}
+
+.atestado{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}

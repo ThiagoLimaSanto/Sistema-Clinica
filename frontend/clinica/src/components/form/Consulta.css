@@ -1,0 +1,26 @@
+.form-row {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.form-row .control {
+    flex: 1;
+}
+
+.form-row .control select,
+.form-row .control input {
+    width: 100%;
+    height: 2rem;
+}
+
+.form-row .control input {
+    padding: .7rem;
+    border: 1px solid #777;
+    border-radius: 5px;
+}
+
+.form-row .control input::placeholder {
+    font-size: .9rem;
+    color: #7b7b7b;
+}

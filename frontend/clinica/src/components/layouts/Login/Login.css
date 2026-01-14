@@ -1,0 +1,67 @@
+.main-container {
+    height: 100vh;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-container {
+    width: 800px;
+    height: 600px;
+    color: #000;
+}
+
+.titulo {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+}
+
+.titulo h1 {
+    font-size: 4rem;
+    margin: 0;
+}
+
+.titulo span {
+    color: #5fadd6;
+}
+
+.search {
+    max-width: 800px;
+    margin: 2rem 0 auto;
+    margin-top: 2rem;
+}
+
+.form-container h1 {
+    text-align: center;
+}
+
+.search input[type='submit'] {
+    border-radius: 8px;
+    background-color: #5fadd6;
+    color: #fff;
+    border: none;
+    max-width: 100px;
+    min-height: 2.5rem;
+    width: 100%;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-top: 1rem;
+    transition: .4s;
+}
+
+.nome-da-clinica{
+    margin-top: 1rem;
+}
+
+.logo img{
+    width: 200px;
+    height: 200px;
+    margin-right: 1rem;
+}
+
+.search input[type='submit']:hover {
+    background-color: #4c8aac;
+}

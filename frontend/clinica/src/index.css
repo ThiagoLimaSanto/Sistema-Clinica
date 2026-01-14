@@ -1,0 +1,16 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family: helvetica;
+    box-sizing: border-box;
+    list-style: none;
+}
+
+h1{
+    margin-bottom: 1rem;
+    font-size: 2.1rem;
+}
+
+.p-4{
+    display: flex;
+}

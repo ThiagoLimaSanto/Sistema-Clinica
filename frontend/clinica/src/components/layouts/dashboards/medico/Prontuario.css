@@ -1,0 +1,142 @@
+.dados-paciente {
+    background-color: #bcbec094;
+    display: flex;
+    justify-content: space-between;
+    height: 100px;
+    margin: 2rem;
+    margin-bottom: 0;
+    padding: 1rem;
+    border-radius: 8px;
+}
+
+.container {
+    position: relative;
+}
+
+.header {
+    margin-right: 2rem;
+    display: flex;
+    align-items: center;
+}
+
+.item-paciente p {
+    font-size: 1.5rem;
+    margin-bottom: .7rem;
+}
+
+.nova-consulta {
+    background-color: #3a84f5;
+    color: #fff;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: .5rem;
+    transition: .3s;
+}
+
+.nova-consulta:hover {
+    background-color: #0066ff;
+}
+
+.prontuario {
+    margin-top: 0;
+    margin: 2rem;
+}
+
+.btns {
+    display: flex;
+    gap: 10px;
+    border-bottom: 1px solid #ccc;
+}
+
+.btn {
+    padding: .7rem 1rem;
+    background-color: #fff;
+    cursor: pointer;
+    border: 1px solid transparent;
+    border-bottom: 1px solid transparent;
+    border-radius: 5px;
+}
+
+.btn.active {
+    border-top-color: #ccc;
+    border-left-color: #ccc;
+    border-right-color: #ccc;
+    border-bottom-color: transparent;
+}
+
+.cads-itens {
+    margin-top: 2rem;
+    border-bottom: 1px solid #7a7a7a;
+    padding-bottom: .4rem;
+}
+
+.cads-itens p {
+    margin-bottom: .3rem;
+}
+
+.cads-itens span {
+    font-weight: bold;
+}
+
+.data {
+    display: flex;
+    gap: 5px;
+}
+
+.cads-itens h2 {
+    margin-bottom: 1rem;
+}
+
+.detalhes {
+    background-color: #fff;
+    border: none;
+    color: #757575d2;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.detalhes:hover {
+    color: #666666;
+    text-decoration: underline;
+}
+
+.modal-overlay {
+    background-color: #e2e3e4;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-65%, -30%);
+    width: 700px;
+}
+
+.modal-header button {
+    background: transparent;
+    border: none;
+    color: #718096;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+}
+
+.modal-header button:hover {
+    color: #E53E3E;
+}
+
+.modal-header h2,
+.modal-body {
+    margin: 1rem;
+}
+
+.modal-section h3, .modal-section{
+    margin-bottom: 1rem;
+}
+
+.modal-section p{
+    margin-bottom: .5rem;
+}

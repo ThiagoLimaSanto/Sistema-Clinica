@@ -1,0 +1,21 @@
+.form-control{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1rem;
+}
+
+.form-control input{
+    padding: .9rem;
+    border: 1px solid #777;
+    border-radius: 1.5rem;
+    background-color: #fff;
+}
+
+.form-control input:focus{
+   outline: 1px solid #000;
+}
+
+.form-control input::placeholder{
+    font-size: 1.1rem;
+    color: #7b7b7b;
+}
